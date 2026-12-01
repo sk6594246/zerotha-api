@@ -1,0 +1,17 @@
+zerotha-api Feature List
+Last updated: 2026-12-01
+
+feature list:# 1. Zerodha Kite Connect login flow (manual once-a-day) ✅
+feature list:# 2. Optional auto-login (reuse access_token for the trading day) ✅
+feature list:# 3. Secure local storage of access_token + login timestamp ✅
+feature list:# 4. Fetch and display available data (quotes, holdings, positions, orders, trades, margins) – configurable ✅
+feature list:# 5. Live market data via polling (LTP) – WebSocket ticker planned next
+feature list:# 6. Execute all order types: Market, Limit, SL, SL-M, Bracket, Cover, AMO ✅
+feature list:# 7. GUI-configurable strategy / trading logic (flags + structure ready) ✅
+feature list:# 8. GUI-configurable risk parameters ✅
+feature list:# 9. Configurable watchlists ✅
+feature list:# 10. Configurable auto-order rules / templates (structure ready)
+feature list:# 11. Order book, trade book and position monitoring ✅
+feature list:# 12. Responsive web UI optimized for fast order placement ✅
+feature list:# 13. Backend FastAPI + frontend React+Vite ✅
+feature list:# 14. Configurable data refresh intervals and displayed fields ✅

@@ -1,0 +1,40 @@
+Project: zerotha-api
+Created: 2026-12-01
+Last updated: 2026-12-01
+
+=== GOAL ===
+Web interface for Zerodha Kite Connect:
+- Fetch market data, holdings, positions, orders, margins
+- Execute all order types
+- Trading logic fully configurable via GUI
+- Login once per day + optional auto-login
+
+=== TECH STACK ===
+- Backend: FastAPI + official kiteconnect SDK
+- Frontend: React + Vite + TypeScript
+- Token: Encrypted local file (Fernet derived from API secret)
+- Config: JSON file (watchlist, risk, UI, strategy flags)
+- Live data: REST polling (LTP) – WebSocket ticker can be added next
+
+=== CURRENT STATUS ===
+MVP code generated and ready to run locally.
+Deployed to GitHub: https://github.com/sk6594246/zerotha-api
+
+=== HOW TO RUN ===
+Backend:
+  cd backend
+  python -m venv .venv && source .venv/bin/activate
+  pip install -r requirements.txt
+  cp .env.example .env   # fill KITE_API_KEY + KITE_API_SECRET
+  uvicorn main:app --reload --port 8000
+
+Frontend:
+  cd frontend
+  npm install
+  npm run dev
+
+Open http://localhost:5173
+
+=== NOTES ===
+- Redirect URL must be registered in Kite developer console as:
+  http://localhost:8000/api/auth/callback
